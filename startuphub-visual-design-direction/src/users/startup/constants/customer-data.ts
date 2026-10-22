@@ -34,6 +34,8 @@ export type Segment = {
   size: string;
   /* How many farms we can theoretically reach in this segment. */
   reachable: string;
+  /* The same reach as a number, so it can be summed. */
+  reachableCount: number;
   /* Share of the addressable base, as a percentage. */
   share: number;
   interviews: number;
@@ -55,6 +57,7 @@ export const segments: Segment[] = [
     name: "Large-scale Agri-farms",
     size: "5K+ acres",
     reachable: "12K+",
+    reachableCount: 12000,
     share: 35,
     interviews: 20,
     fit: 92,
@@ -69,6 +72,7 @@ export const segments: Segment[] = [
     name: "Cooperative farms",
     size: "500–2K acres",
     reachable: "8K+",
+    reachableCount: 8000,
     share: 22,
     interviews: 18,
     fit: 74,
@@ -83,6 +87,7 @@ export const segments: Segment[] = [
     name: "Smallholder farms",
     size: "<500 acres",
     reachable: "5K+",
+    reachableCount: 5000,
     share: 20,
     interviews: 9,
     fit: 18,
@@ -97,6 +102,7 @@ export const segments: Segment[] = [
     name: "Individual growers",
     size: "<40 acres",
     reachable: "3K+",
+    reachableCount: 3000,
     share: 15,
     interviews: 0,
     fit: 12,
@@ -139,6 +145,9 @@ export const rejectedSegment = segments.find((s) => s.status === "Rejected")!;
 
 /* The share of the addressable base we have mapped to a segment. */
 export const mappedShare = segments.reduce((sum, s) => sum + s.share, 0);
+
+/* Every farm we can theoretically reach. */
+export const addressableBase = segments.reduce((sum, s) => sum + s.reachableCount, 0);
 
 /* Reach we cannot yet attribute to a segment. */
 export const unmappedShare = 100 - mappedShare;
@@ -404,6 +413,10 @@ export type Survey = {
   status: "Live" | "Closed";
   closes: string;
   question: string;
+  /* What this survey established. */
+  proves: string;
+  /* The validation experiment it feeds, when it feeds one. */
+  experimentId?: string;
 };
 
 export const surveys: Survey[] = [
@@ -417,6 +430,8 @@ export const surveys: Survey[] = [
     status: "Live",
     closes: "Apr 18",
     question: "How painful is water stress in a normal season?",
+    proves: "Water stress severity is 8.2 / 10 — the problem is real and ranked first.",
+    experimentId: "ve-severity",
   },
   {
     id: "sv-pricing",
@@ -428,6 +443,8 @@ export const surveys: Survey[] = [
     status: "Live",
     closes: "Apr 24",
     question: "Would you pay ₹200 per acre for 10-day-early alerts?",
+    proves: "71% accept ₹180–220 per acre; nobody accepted above ₹240.",
+    experimentId: "ve-price",
   },
   {
     id: "sv-feature",
@@ -439,6 +456,8 @@ export const surveys: Survey[] = [
     status: "Live",
     closes: "Apr 30",
     question: "Which feature should we build first this quarter?",
+    proves: "WhatsApp is the carrier 54% of the time — the app is not the channel.",
+    experimentId: "ve-channel",
   },
   {
     id: "sv-nps",
@@ -450,6 +469,7 @@ export const surveys: Survey[] = [
     status: "Live",
     closes: "Apr 12",
     question: "Would you recommend this to another grower?",
+    proves: "Promoters outnumber detractors 3:1, almost all from large-scale farms.",
   },
   {
     id: "sv-usability",
@@ -461,11 +481,17 @@ export const surveys: Survey[] = [
     status: "Closed",
     closes: "Mar 28",
     question: "Could you set up the alert on your own?",
+    proves: "Only 42% could set the alert up alone — onboarding has to ship.",
   },
 ];
 
 export const totalSent = surveys.reduce((sum, s) => sum + s.sent, 0);
 export const totalResponses = surveys.reduce((sum, s) => sum + s.responses, 0);
+
+/* The experiments no survey has answered yet. */
+export const uncoveredExperiments = experiments.filter(
+  (e) => !surveys.some((s) => s.experimentId === e.id),
+);
 
 /* Aggregate completion across the whole program. */
 export const responseRate = Math.round((totalResponses / totalSent) * 100);

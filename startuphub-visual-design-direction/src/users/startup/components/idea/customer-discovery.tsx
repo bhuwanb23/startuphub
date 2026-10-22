@@ -29,12 +29,6 @@ import {
   testedSegments,
 } from "@/users/startup/constants/customer-data";
 
-/* The interview funnel — how raw conversations become usable evidence. */
-const funnel = discoveryFunnel;
-
-/* The segments we have actually interviewed. */
-const segments = testedSegments;
-
 export function CustomerDiscovery() {
   return (
     <div className="space-y-5">
@@ -77,14 +71,14 @@ export function CustomerDiscovery() {
           action={<Badge tone="accent">120 outreach</Badge>}
         >
           <div className="space-y-3">
-            {funnel.map((f) => (
+            {discoveryFunnel.map((f) => (
               <div key={f.stage} className="grid grid-cols-[130px_1fr_54px] items-center gap-3">
                 <span className="truncate text-[12.5px] font-medium text-slate-600">
                   {f.stage}
                 </span>
                 <div>
                   <Progress
-                    value={(f.count / funnel[0].count) * 100}
+                    value={(f.count / discoveryFunnel[0].count) * 100}
                     tone="accent"
                   />
                   <p className="mt-1 text-[11px] text-slate-400">{f.note}</p>
@@ -133,7 +127,7 @@ export function CustomerDiscovery() {
       {/* 3 — Segment matrix */}
       <Card title="Segment matrix" action={<Badge tone="accent">3 segments</Badge>} pad={false}>
         <ul className="divide-y divide-line">
-          {segments.map((s) => (
+          {testedSegments.map((s) => (
             <li key={s.id} className="px-5 py-4">
               <div className="flex flex-wrap items-center gap-3">
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-accent-soft text-[11px] font-bold text-accent">

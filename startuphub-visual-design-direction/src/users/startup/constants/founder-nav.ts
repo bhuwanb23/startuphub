@@ -106,7 +106,15 @@ export const founderNav: FounderGroup[] = [
       { name: "Competitor Analysis", href: "/founder/market/competitors" },
     ],
   },
-  { label: "Customers", icon: Users, href: "/founder/customers" },
+  {
+    label: "Customers", icon: Users, href: "/founder/customers",
+    subs: [
+      { name: "Customer Overview", href: "/founder/customers" },
+      { name: "Segments & Personas", href: "/founder/customers/segments" },
+      { name: "Surveys", href: "/founder/customers/surveys" },
+      { name: "Feedback & Sentiment", href: "/founder/customers/feedback" },
+    ],
+  },
   {
     label: "Funding", icon: Wallet, href: "/founder/funding",
     subs: [
