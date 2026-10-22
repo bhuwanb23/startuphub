@@ -121,7 +121,7 @@ export const founderNav: FounderGroup[] = [
       { name: "Funding Overview", href: "/founder/funding" },
       { name: "Funding Discovery", href: "/founder/funding/discovery" },
       { name: "Investor Matching", href: "/founder/funding/matching" },
-      { name: "Fundraising", href: "/founder/funding#raise", soon: true },
+      { name: "Fundraising", href: "/founder/funding/fundraising" },
       { name: "Pitch Deck", href: "/founder/funding/pitch" },
       { name: "Data Room", href: "/founder/funding/data-room" },
     ],
