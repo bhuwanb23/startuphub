@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background (delete this line for a transparent PNG) -->
+  <rect width="1200" height="600" rx="28" fill="#F7FAFF"/>
+
+  <!-- Curved band -->
+  <path d="M256 53.7 A255 255 0 0 1 256 546.3" fill="none" stroke="#E2EAF3" stroke-width="72" stroke-linecap="round"/>
+
+  <!-- Hub -->
+  <circle cx="190" cy="300" r="125" fill="#12304A" filter="url(#sh)"/>
+  <circle cx="190" cy="300" r="113" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="190" y="235" text-anchor="middle" font-size="22" font-weight="600" fill="#7DD3FC">01</text>
+  <text x="190" y="287" text-anchor="middle" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="1">NOVELTY</text>
+  <text x="190" y="330" text-anchor="middle" font-size="21" fill="#CBD5E1">What makes us</text>
+  <text x="190" y="357" text-anchor="middle" font-size="21" fill="#CBD5E1">different?</text>
+
+  <!-- Connectors -->
+  <g stroke-width="3">
+    <line x1="353.5" y1="79.2"  x2="505" y2="79.2"  stroke="#6D28D9"/>
+    <line x1="446.8" y1="172.5" x2="505" y2="172.5" stroke="#DB2777"/>
+    <line x1="481"   y1="300"   x2="505" y2="300"   stroke="#EF4444"/>
+    <line x1="446.8" y1="427.5" x2="505" y2="427.5" stroke="#F59E0B"/>
+    <line x1="353.5" y1="520.8" x2="505" y2="520.8" stroke="#84CC16"/>
+  </g>
+  <circle cx="505" cy="79.2"  r="6" fill="#6D28D9"/>
+  <circle cx="505" cy="172.5" r="6" fill="#DB2777"/>
+  <circle cx="505" cy="300"   r="6" fill="#EF4444"/>
+  <circle cx="505" cy="427.5" r="6" fill="#F59E0B"/>
+  <circle cx="505" cy="520.8" r="6" fill="#84CC16"/>
+
+  <!-- Node 1: Unified ecosystem (network icon) -->
+  <g transform="translate(317.5 79.2)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#6D28D9" stroke-width="8"/>
+    <g stroke="#6D28D9" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M0 -9 L-12 9 M0 -9 L12 9 M-12 9 H12"/>
+      <circle cx="0" cy="-10" r="5" fill="#fff"/>
+      <circle cx="-12" cy="10" r="5" fill="#fff"/>
+      <circle cx="12" cy="10" r="5" fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- Node 2: Lifecycle (chevrons) -->
+  <g transform="translate(410.8 172.5)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#DB2777" stroke-width="8"/>
+    <path d="M-16 -10 L-7 0 L-16 10 M-4 -10 L5 0 L-4 10 M8 -10 L17 0 L8 10" fill="none" stroke="#DB2777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Node 3: Resource sharing (swap arrows) -->
+  <g transform="translate(445 300)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#EF4444" stroke-width="8"/>
+    <path d="M-14 -7 H14 M8 -13 L14 -7 L8 -1 M14 8 H-14 M-8 2 L-14 8 L-8 14" fill="none" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Node 4: AI (sparkle) -->
+  <g transform="translate(410.8 427.5)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#F59E0B" stroke-width="8"/>
+    <path d="M0 -17 L4.5 -4.5 L17 0 L4.5 4.5 L0 17 L-4.5 4.5 L-17 0 L-4.5 -4.5 Z" fill="#F59E0B"/>
+  </g>
+
+  <!-- Node 5: Intelligence (bar chart) -->
+  <g transform="translate(317.5 520.8)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#84CC16" stroke-width="8"/>
+    <path d="M-11 12 V3 M0 12 V-6 M11 12 V-14" stroke="#65A30D" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Text -->
+  <g>
+    <text x="525" y="75"  font-size="28" font-weight="700" fill="#1B1464">Unified Ecosystem</text>
+    <text x="525" y="102" font-size="21" fill="#475569">All stakeholders connected on one platform</text>
+
+    <text x="525" y="168" font-size="28" font-weight="700" fill="#1B1464">End-to-End Lifecycle</text>
+    <text x="525" y="195" font-size="21" fill="#475569">From idea evaluation to funding and growth</text>
+
+    <text x="525" y="296" font-size="28" font-weight="700" fill="#1B1464">Resource Sharing</text>
+    <text x="525" y="323" font-size="21" fill="#475569">Share infrastructure, expertise and opportunities</text>
+
+    <text x="525" y="423" font-size="28" font-weight="700" fill="#1B1464">AI-Driven Matching</text>
+    <text x="525" y="450" font-size="21" fill="#475569">Evaluate ideas, recommend and match stakeholders</text>
+
+    <text x="525" y="516" font-size="28" font-weight="700" fill="#1B1464">Ecosystem Intelligence</text>
+    <text x="525" y="543" font-size="21" fill="#475569">Scattered data turned into actionable insights</text>
+  </g>
+</svg>
