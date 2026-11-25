@@ -3,3 +3,4 @@ dist/
 .next/
 __pycache__/
 out/
+tsconfig.tsbuildinfo
