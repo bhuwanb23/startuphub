@@ -87,8 +87,8 @@ export const incubatorNav: AppNavGroup[] = [
     label: "Resources", icon: Layers, href: "/incubator/resources",
     subs: [
       { name: "Resource Inventory", href: "/incubator/resources" },
-      { name: "Resource Requests", href: "/incubator/resources#requests", soon: true },
-      { name: "Resource Allocation", href: "/incubator/resources#allocation", soon: true },
+      { name: "Resource Requests", href: "/incubator/resources/requests" },
+      { name: "Resource Allocation", href: "/incubator/resources/allocation" },
       { name: "Utilization", href: "/incubator/resources/utilization" },
     ],
   },
@@ -97,11 +97,20 @@ export const incubatorNav: AppNavGroup[] = [
     subs: [
       { name: "Funding Support", href: "/incubator/support/funding" },
       { name: "IPR Support", href: "/incubator/support/ipr" },
-      { name: "Market Support", href: "/incubator/support#market", soon: true },
-      { name: "Investor Connections", href: "/incubator/support#investors", soon: true },
+      { name: "Market Support", href: "/incubator/support/market" },
+      { name: "Investor Connections", href: "/incubator/support/investors" },
     ],
   },
-  { label: "Events & Workshops", icon: CalendarDays, href: "/incubator/events" },
+  {
+    label: "Events & Workshops", icon: CalendarDays, href: "/incubator/events",
+    subs: [
+      { name: "Event Management", href: "/incubator/events" },
+      { name: "Event Calendar", href: "/incubator/events/calendar" },
+      { name: "Registrations", href: "/incubator/events/registrations" },
+      { name: "Speakers & Sessions", href: "/incubator/events/speakers" },
+      { name: "Feedback & Outcomes", href: "/incubator/events/feedback" },
+    ],
+  },
   {
     label: "Performance", icon: TrendingUp, href: "/incubator/performance",
     subs: [

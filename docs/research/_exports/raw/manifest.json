@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-22T08:01:56+00:00",
+  "generated_at": "2026-10-23T09:23:02+00:00",
   "project": "StartupHub",
   "phase": 0,
   "note": "Every export file, with SHA-256 so downstream consumers can verify integrity.",
@@ -590,72 +590,72 @@
     {
       "path": "_exports/docx/StartupHub_Competitor_Pack.docx",
       "bytes": 405015,
-      "sha256": "1eb62f0ab74ccc07a53e3faf100d419e88bd043c38d8ebc8b11e3826ff287a02"
+      "sha256": "078ef838ec40934a5f9c83c6fa06546431d67a15a6c2d1282d991ac76159b369"
     },
     {
       "path": "_exports/docx/StartupHub_Phase0_Findings.docx",
       "bytes": 793805,
-      "sha256": "984f59f78a4623326f207adc5606d6d1e0d9ccf47ef7766a5a07fbfd690f924e"
+      "sha256": "648e4cc8cc1108677959a2c0019ad9c389b9902ba9f6c2d05467a13272feae6b"
     },
     {
       "path": "_exports/docx/StartupHub_Positioning_Gaps.docx",
       "bytes": 266935,
-      "sha256": "88371c6c4814c8b81f67c92c650d5744b190ee42a87239fc996a6037f7bca999"
+      "sha256": "c9fee937ab084a49cd8d50afe5c78f8ca493d9a3c548b0887d1cb2afc2113d46"
     },
     {
       "path": "_exports/docx/StartupHub_Segment_Census.docx",
       "bytes": 365869,
-      "sha256": "d55ba32dd62d2b3018f62b8ee234fde6e7c7706bb35a982cfa41bee13ab4848c"
+      "sha256": "22a6ebd2f1b4f58d723dae21581781546f2171026840f187d5d7a51636006e18"
     },
     {
       "path": "_exports/docx/StartupHub_Source_Register.docx",
       "bytes": 53294,
-      "sha256": "d2c4873f0e756f01dc8c574b53cb1de3679a09c2f690e2abb4ec841876399601"
+      "sha256": "dc71ac64d61a077662655f428abb6921f24084046e3d7a600c41d6185b124461"
     },
     {
       "path": "_exports/json/competitors.json",
       "bytes": 38611,
-      "sha256": "f88b1619c8be02941972bcd494cdef8e6451be8675e21c9ae2e1723de39dbbe4"
+      "sha256": "e98b03e6d127c066ca20dcefca41d3bcfb4b9437b60900170ed06c96c4a3a4a9"
     },
     {
       "path": "_exports/json/decision_log.json",
       "bytes": 12777,
-      "sha256": "47bfa607d575b99f0cfff08cbe53003802972d9c7314a937b37ed95c9a2161f1"
+      "sha256": "976073255c19467b4055c0267f76dde8d649c8563fbfcfcb9f4cfd4251a9adc2"
     },
     {
       "path": "_exports/json/open_questions.json",
       "bytes": 17796,
-      "sha256": "60445f319c240e2fdd15948cd1f8aa7ef14ce4169282b579fe9b967d13bcd88d"
+      "sha256": "697685cb26248b6edeeeb7335413194cbb4ba74f4e38c9ed1ac6e749aebe1e8c"
     },
     {
       "path": "_exports/json/positioning_gaps.json",
       "bytes": 16312,
-      "sha256": "917649f20890e050143717608341e1003048e2a4aea5e458f2d5ba522d3cd55a"
+      "sha256": "653f3f1765a8fa0776bd5c0c713348aeaeb33eae4ece5ed4d053a9d2e2fc365b"
     },
     {
       "path": "_exports/json/pricing_ledger.json",
       "bytes": 17377,
-      "sha256": "1a0c21821dd0ccf2fc147f0545c44aa65d614e1e4806418bcfb4b8e7473895c4"
+      "sha256": "173ac7534e21cdc389d260954fdc682decf97d7766145ed6d55ae9d566fc7357"
     },
     {
       "path": "_exports/json/problem_evidence.json",
       "bytes": 16183,
-      "sha256": "00262d635c28e87d5987701aac0ae0c36562762392dd8de4c489896bce87a6e9"
+      "sha256": "9e2eaf132322c6e60e0954c9f0d2178b5bc7063b81b375b58a97518ab363c046"
     },
     {
       "path": "_exports/json/segment_census.json",
       "bytes": 7603,
-      "sha256": "80b3536e0ea99ad1093f81190e37f775d0aeca1125f2f379b7d3a9880e6d2e11"
+      "sha256": "4f26df59bed37bd9870dbc739edca7f09baee6959dfc08e6881b485b85fd449a"
     },
     {
       "path": "_exports/json/source_registry.json",
       "bytes": 51983,
-      "sha256": "e2a2aec6f1e22dd1812c2313e4e06f768c6ae065de189a7f4285bfc499622949"
+      "sha256": "e9df48fbb07b1f7330d1607422f4c23e16bee371c7bab8e10da33d1c6ea9db1c"
     },
     {
       "path": "_exports/json/startuphub_research_phase0.json",
       "bytes": 3292,
-      "sha256": "0f6b3872fd68639d8da6536a56ee19aed380b5a1910405aa499f6837ee96ad11"
+      "sha256": "3929700970c7279a799ccefc9f6d92a324d86d411fa6b34cedbd8919aa0ad676"
     },
     {
       "path": "_exports/phase1/csv/iic_absence_vocabulary.csv",
@@ -1390,102 +1390,102 @@
     {
       "path": "_exports/raw/schema/competitors.schema.json",
       "bytes": 1295,
-      "sha256": "1070bd668ec45bb431e2b77b8f7572ed20b761972d4981f1962e00dc7aae56af"
+      "sha256": "03366302b7a89951e6d3e6a23d04c481412fed8510c9437d43cd311ec1e6550c"
     },
     {
       "path": "_exports/raw/schema/decision_log.schema.json",
       "bytes": 498,
-      "sha256": "36a67627d6acd807fc92cf6b31ada105e2236917c46a2102402a4f93fb417b25"
+      "sha256": "1f19012a9c993f7413f8ef5ada07f43160425dd8b31f4c040fb02ac3816211eb"
     },
     {
       "path": "_exports/raw/schema/nirf_dpiit_startups.schema.json",
       "bytes": 3103,
-      "sha256": "2f651abc0b19d0b103fd3626dd0afe15b5c9c34f609183cecdcfa6a805d6808c"
+      "sha256": "6e5b3969c2514d4d931d323fd39406607f9ccaa158250a29cf1d67c363fd7c97"
     },
     {
       "path": "_exports/raw/schema/open_questions.schema.json",
       "bytes": 648,
-      "sha256": "4c84bb070dc64f0c86305f73e92274d130eb4b573bfe2ed83f6370377b7306c0"
+      "sha256": "9137cd77c08a13526ffca84d0c8b0ca09edd2f7a9fed5adba604a3306fad4ab0"
     },
     {
       "path": "_exports/raw/schema/positioning_gaps.schema.json",
       "bytes": 614,
-      "sha256": "de8330ad817108ff827ec88e6602645d485157033ed2395e0649ca54201d4e64"
+      "sha256": "36f29f81ea3aa165399ab8751c50a2c45e300d0ee1cd4b3cdd6ebca5c0aeb0fe"
     },
     {
       "path": "_exports/raw/schema/pricing_ledger.schema.json",
       "bytes": 657,
-      "sha256": "a89dd1690f7ee9d9355015d9c1be59f17608a94cb34682d26c21b7466c3a5d2d"
+      "sha256": "7a5d115c0dd602d7d904c22b386d303c079bbdcbbc8d368f8a3039e648426e19"
     },
     {
       "path": "_exports/raw/schema/problem_evidence.schema.json",
       "bytes": 564,
-      "sha256": "ba125d343adb2aaeb42156f77db63e6f163f32f28b0dea23f6cba378dad09c52"
+      "sha256": "24ec0b287c1204aa8788e407de87f1d4ad3d682bde87620958be9630c97ff10e"
     },
     {
       "path": "_exports/raw/schema/segment_census.schema.json",
       "bytes": 561,
-      "sha256": "93e3272b074d71661efff6daa0d899d622ca54345b58355431834202fe4c98a1"
+      "sha256": "7a9d67c8c71d31e28d1ed43e24728762811cd252759d7155024c92e7d6eee140"
     },
     {
       "path": "_exports/raw/schema/source_registry.schema.json",
       "bytes": 730,
-      "sha256": "1dfe66aa564c9f90e85175033d75f54b89e215be787248472f62bfba7ff50e87"
+      "sha256": "4d4d18499e0dcd56cd777efc57b5ff4daa59abad3dbdf757a657593abb09d8bf"
     },
     {
       "path": "_exports/xlsx/01_Segment_Census.xlsx",
       "bytes": 13687,
-      "sha256": "35783d4fbd579b7da138a506f4a334d57456b4ec2128d497f69f2be97b1047b3"
+      "sha256": "f1a137f62ac102af3b4fa4cf4376183df115af5b88a7f19cbf47dbbc45c52609"
     },
     {
       "path": "_exports/xlsx/02_Competitor_Matrix.xlsx",
       "bytes": 24748,
-      "sha256": "069a28ffd94266db78c0a22255d2070e458109c385c793b915153bfc9527ce2f"
+      "sha256": "448f28aafe0bee88d3da2460f3b29cf9dde98a08b52872f249c6409b358bb4e8"
     },
     {
       "path": "_exports/xlsx/03_Pricing_Evidence.xlsx",
       "bytes": 13557,
-      "sha256": "dcc39c8a8d350367477ba337c284ebd5cde7b319a25533168b2655048bc1df89"
+      "sha256": "57e612900b2fe52ef193c35f7f8430d7bab145d73fbf474d6c8634e8e440f9c3"
     },
     {
       "path": "_exports/xlsx/04_Problem_Evidence.xlsx",
       "bytes": 15288,
-      "sha256": "e9ccc022f492106b6ea7fdbc91349ee5f561fd6430b5a359578f5f649ee142d9"
+      "sha256": "e43e7dff38873016d027a6d9069d4ef47826330c7f2c8882798169b4611ab396"
     },
     {
       "path": "_exports/xlsx/05_Open_Questions_Decisions.xlsx",
       "bytes": 20431,
-      "sha256": "d0c64ce2eeaead06578eb80e0c6ec9f03736d8343ee117d6cdcbbd5e7bbab5c6"
+      "sha256": "f6374cfd743252c395c85a905c81d8c61d44de04eb7f92f3764f4a3c6be2cd78"
     },
     {
       "path": "_exports/xlsx/08_Competitor_Matrix.xlsx",
       "bytes": 38506,
-      "sha256": "ce87af8fcbded793701b34bf0adaf0de4a2a75884bd210000a807b7133ea82f2"
+      "sha256": "48f4f697c37a1d6a30b1836957f6a709d23a034068f8b8d019339873756f50c6"
     },
     {
       "path": "_exports/xlsx/09_Competitor_User_Reviews.xlsx",
       "bytes": 31413,
-      "sha256": "9c7267066d813bf5949f0d846075b6d4b2dbefb98785053813dc35ec33f70424"
+      "sha256": "8783d5a476eb58ce5d2446d9a87ab48c0cb352ac399382719c395e28d350f7f6"
     },
     {
       "path": "_exports/xlsx/10_Feature_Gap.xlsx",
-      "bytes": 26822,
-      "sha256": "307c4dd136d92a15db1eda1c41a1afe40367f41dd5d8526700eaa0e0497c6583"
+      "bytes": 26823,
+      "sha256": "9e805409ed87ae7ada95bcfb9c2abae7ef409061e660e5c3fb44b7829aef4723"
     },
     {
       "path": "_exports/xlsx/11_Customer_Journey.xlsx",
-      "bytes": 26354,
-      "sha256": "d3e755527e7e33d2e86586a1606258d6e124686372a5a3cf3e5cd5cb8361b74a"
+      "bytes": 26356,
+      "sha256": "7c77ad52db2d34fd535ef072aae5d72360ab64ec938a99b67e303aeeea439f21"
     },
     {
       "path": "_exports/xlsx/16_Questions_Funding.xlsx",
       "bytes": 15702,
-      "sha256": "8c546d14aa6e25b3b05c7f3f269c29aaa3b082b0516284f73c84c5fd9da99b02"
+      "sha256": "dfd4c255c6625f18545b135e85fc1ecf2db50951d7ebe26043d26c01f7c94a22"
     },
     {
       "path": "_exports/xlsx/StartupHub_Research_Database_MASTER.xlsx",
       "bytes": 77376,
-      "sha256": "7932f618e3d2680b6b6105411736fd63d8a96aa2df19418a94943b643b47995a"
+      "sha256": "2183881169438a5c07e025aa21af91b821ea71b51050cf60c31e8551abfd9369"
     },
     {
       "path": "ASSETS.md",
@@ -1999,8 +1999,13 @@
     },
     {
       "path": "17_PPT_Assets/README.md",
-      "bytes": 4495,
-      "sha256": "87779c4a06ef9a90765659f1ed950758748d294c87a7b45c5b7d81822620fc2f"
+      "bytes": 8174,
+      "sha256": "e47ba16606c8f47b469b8c00cdad617781c864960c6b02d94afd218bc0ff5762"
+    },
+    {
+      "path": "17_PPT_Assets/grant_requirement.png",
+      "bytes": 94226,
+      "sha256": "db80b33783125a8760290a47654e59e2073db00ce96062e5b7915a80a55d6ad3"
     },
     {
       "path": "17_PPT_Assets/ppt_01_market_momentum.png",
@@ -2011,6 +2016,26 @@
       "path": "17_PPT_Assets/ppt_02_ecosystem_metrics.png",
       "bytes": 94363,
       "sha256": "69a31aa4a16d0292e7e0fca8aeb373f7803e5a77dcb3936a675ff9ae989effbc"
+    },
+    {
+      "path": "17_PPT_Assets/ue_01_unit_economics.png",
+      "bytes": 202839,
+      "sha256": "7512705aac6e7fa2ba39b86fdd5d0b7d2741abdb769d0de76948fb735633111d"
+    },
+    {
+      "path": "17_PPT_Assets/ue_02_cost_to_serve.png",
+      "bytes": 212732,
+      "sha256": "263a8ed24b1280e70c6c446b38c73f767cf5e347eaf681b953cd9958f8bfe6d4"
+    },
+    {
+      "path": "17_PPT_Assets/ue_03_cac_gap.png",
+      "bytes": 207387,
+      "sha256": "d2c1e059f8b2cbf750ce6bdc593a4216bcba4b9db5cf7fb0b6221b2c531d1b53"
+    },
+    {
+      "path": "17_PPT_Assets/ue_04_full_story.png",
+      "bytes": 379302,
+      "sha256": "e654f346208152757d0a91bc274ad7dceabc48c7625ff1f74ea59a02a3452df5"
     }
   ],
   "counts": {
@@ -2020,8 +2045,8 @@
     "xlsx": 11,
     "docx": 5,
     "svg": 6,
-    "png": 91,
+    "png": 96,
     "mmd": 6,
-    "total_files": 401
+    "total_files": 406
   }
 }
