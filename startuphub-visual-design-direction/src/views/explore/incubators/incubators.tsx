@@ -15,7 +15,7 @@ export function IncubatorsView() {
             <span className="text-accent">fits your stage.</span>
           </>
         }
-        lead="450+ verified incubators and accelerators — with real program data, mentor depth and facilities listed. Apply to several with one profile."
+        lead="Verified incubators and accelerators — with real program data, mentor depth and facilities listed. Apply to several with one profile."
       />
 
       <section className="bg-soft py-14 md:py-16">

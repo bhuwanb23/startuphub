@@ -15,7 +15,7 @@ export function StartupsView() {
             <span className="text-accent">right now.</span>
           </>
         }
-        lead="Search the public ecosystem — verified profiles, real stages. Financials and contact details unlock after you join."
+        lead="A verification-first directory of the ventures building right now. Real profiles, real stages — financials and contact details unlock after you join."
       />
 
       <section className="bg-soft py-14 md:py-16">

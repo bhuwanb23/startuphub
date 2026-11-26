@@ -11,11 +11,11 @@ export function ResourcesView() {
         eyebrow="Resource Hub"
         title={
           <>
-            $250K+ of fuel,{" "}
-            <span className="text-accent">unlocked by stage.</span>
+            The fuel your startup{" "}
+            <span className="text-accent">needs, by stage.</span>
           </>
         }
-        lead="Cloud credits, lab time, grants, templates and talent — every resource on the platform, claimable as your startup advances."
+        lead="Cloud credits, lab time, grants, templates and talent — verified resources on the platform, claimable as your startup advances."
       />
 
       <section className="bg-soft py-14 md:py-16">

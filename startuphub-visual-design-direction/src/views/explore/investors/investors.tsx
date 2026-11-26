@@ -15,7 +15,7 @@ export function InvestorsDirectoryView() {
             <span className="text-accent">your stage and thesis.</span>
           </>
         }
-        lead="480+ verified investors — with public theses, ticket sizes and portfolio signals. Warm introductions happen inside the platform."
+        lead="Verified investors with public theses, ticket sizes and portfolio signals. Warm introductions happen inside the platform."
       />
 
       <section className="bg-soft py-14 md:py-16">

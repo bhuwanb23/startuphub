@@ -15,7 +15,7 @@ export function MentorsDirectoryView() {
             <span className="text-accent">before you.</span>
           </>
         }
-        lead="2,800+ verified experts across product, growth, IPR, fundraising and more. Request structured mentorship — not cold LinkedIn asks."
+        lead="Verified operators across product, growth, IPR, fundraising and more. Request structured mentorship — not cold LinkedIn asks."
       />
 
       <section className="bg-soft py-14 md:py-16">
