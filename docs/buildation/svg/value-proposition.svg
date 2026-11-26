@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background (delete this line for a transparent PNG) -->
+  <rect width="1200" height="600" rx="28" fill="#F7FAFF"/>
+
+  <!-- Curved band -->
+  <path d="M309.7 74.9 A255 255 0 0 1 309.7 525.1" fill="none" stroke="#E2EAF3" stroke-width="72" stroke-linecap="round"/>
+
+  <!-- Hub -->
+  <circle cx="190" cy="300" r="125" fill="#12304A" filter="url(#sh)"/>
+  <circle cx="190" cy="300" r="113" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="190" y="232" text-anchor="middle" font-size="22" font-weight="600" fill="#7DD3FC">02</text>
+  <text x="190" y="276" text-anchor="middle" font-size="36" font-weight="800" fill="#FFFFFF" letter-spacing="1">VALUE</text>
+  <text x="190" y="312" text-anchor="middle" font-size="29" font-weight="800" fill="#FFFFFF">PROPOSITION</text>
+  <text x="190" y="352" text-anchor="middle" font-size="21" fill="#CBD5E1">Why it matters</text>
+
+  <!-- Connectors -->
+  <g stroke-width="3">
+    <line x1="406.3" y1="119.7" x2="505" y2="119.7" stroke="#6D28D9"/>
+    <line x1="472.3" y1="234"   x2="505" y2="234"   stroke="#DB2777"/>
+    <line x1="472.3" y1="366"   x2="505" y2="366"   stroke="#F59E0B"/>
+    <line x1="406.3" y1="480.3" x2="505" y2="480.3" stroke="#84CC16"/>
+  </g>
+  <circle cx="505" cy="119.7" r="6" fill="#6D28D9"/>
+  <circle cx="505" cy="234"   r="6" fill="#DB2777"/>
+  <circle cx="505" cy="366"   r="6" fill="#F59E0B"/>
+  <circle cx="505" cy="480.3" r="6" fill="#84CC16"/>
+
+  <!-- Node 1: Startups (rocket) -->
+  <g transform="translate(370.3 119.7)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#6D28D9" stroke-width="8"/>
+    <g fill="none" stroke="#6D28D9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 -17 C9 -9 9 6 0 14 C-9 6 -9 -9 0 -17 Z"/>
+      <circle cx="0" cy="-5" r="3.5"/>
+      <path d="M-8 5 L-14 14 L-6 10 M8 5 L14 14 L6 10"/>
+    </g>
+  </g>
+
+  <!-- Node 2: Institutions (building) -->
+  <g transform="translate(436.3 234)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#DB2777" stroke-width="8"/>
+    <g fill="none" stroke="#DB2777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-11" y="-15" width="22" height="30" rx="2"/>
+      <path d="M-5 -7 H-3 M3 -7 H5 M-5 1 H-3 M3 1 H5 M-3 15 V8 H3 V15"/>
+    </g>
+  </g>
+
+  <!-- Node 3: Investors (coin) -->
+  <g transform="translate(436.3 366)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#F59E0B" stroke-width="8"/>
+    <circle r="15" fill="none" stroke="#F59E0B" stroke-width="3"/>
+    <text x="0" y="8" text-anchor="middle" font-size="22" font-weight="800" fill="#F59E0B">$</text>
+  </g>
+
+  <!-- Node 4: Ecosystem (globe) -->
+  <g transform="translate(370.3 480.3)" filter="url(#sh)">
+    <circle r="36" fill="#fff" stroke="#84CC16" stroke-width="8"/>
+    <g fill="none" stroke="#65A30D" stroke-width="3" stroke-linecap="round">
+      <circle r="15"/>
+      <ellipse rx="6.5" ry="15"/>
+      <path d="M-15 0 H15"/>
+    </g>
+  </g>
+
+  <!-- Text -->
+  <g>
+    <text x="525" y="105" font-size="28" font-weight="700" fill="#1B1464">Startups</text>
+    <text x="525" y="132" font-size="21" font-weight="600" fill="#6D28D9">Accelerated growth</text>
+    <text x="525" y="158" font-size="20" fill="#475569">Mentors, investors &amp; IPR support from one platform</text>
+
+    <text x="525" y="220" font-size="28" font-weight="700" fill="#1B1464">Institutions &amp; Incubators</text>
+    <text x="525" y="247" font-size="21" font-weight="600" fill="#DB2777">Simplified management</text>
+    <text x="525" y="273" font-size="20" fill="#475569">Central tracking, better allocation, structured reports</text>
+
+    <text x="525" y="352" font-size="28" font-weight="700" fill="#1B1464">Investors &amp; Industry</text>
+    <text x="525" y="379" font-size="21" font-weight="600" fill="#D97706">Better connections</text>
+    <text x="525" y="405" font-size="20" fill="#475569">Find relevant startups by sector, stage and need</text>
+
+    <text x="525" y="466" font-size="28" font-weight="700" fill="#1B1464">The Ecosystem</text>
+    <text x="525" y="493" font-size="21" font-weight="600" fill="#65A30D">Connected innovation</text>
+    <text x="525" y="519" font-size="20" fill="#475569">Less fragmentation, more transparent outcomes</text>
+  </g>
+</svg>
